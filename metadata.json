@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Binance Bot",
+  "description": "TypeScript Binance Spot and USD-M Futures trading bot workbench with WebSocket-first execution, RiskGuard enforcement, SQLite ledger, backtesting, and Kill Switch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
